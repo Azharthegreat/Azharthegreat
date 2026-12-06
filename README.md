@@ -7,11 +7,11 @@ things.
 
 Most of what's public here started as a fix for something that went wrong on a live project.
 
-**[netsuite-agent-skills](https://github.com/Azharthegreat/netsuite-agent-skills)**: 22 skills
+**[netsuite-agent-skills](https://github.com/Azharthegreat/netsuite-agent-skills)**: 100 skills
 that teach Claude Code, Codex and Cursor how NetSuite actually behaves. SuiteScript and
-Map/Reduce, SuiteQL from saved searches, CSV imports, OAuth 2.0 M2M, RESTlets, SDF deploy
-preflight, sandbox refreshes, SuiteCommerce extensions and role audits, each checked against
-Oracle's Help Center with sources listed.
+SuiteQL, saved searches, period close and revenue recognition, order to cash, procure to pay,
+inventory and manufacturing, REST and OAuth integrations, SDF deploys and SuiteCommerce, each
+checked against Oracle's Help Center with sources listed.
 
 **[agent-skills](https://github.com/Azharthegreat/agent-skills)**: 29 skills for Claude Code,
 Codex and Cursor. A diff gate that catches an agent deleting tests to go green, a SuiteScript
